@@ -61,10 +61,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nyamukkurus&theme=tokyonight&hide_border=true&background=0D1117&ring=34D399&fire=38BDF8&currStreakLabel=34D399" alt="GitHub Streak" />
 </div>
 🛡️ Security & Infrastructure Telemetry
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=760&lines=Rayhan+Maulana%2C+S.T.+%7C+Informatics+UHAMKA;Junior+Penetration+Tester+%7C+Full-Stack+Web+Dev;MikroTik+(MTCNA)+%7C+BNSP+%7C+Hikvision+(HCSA-HACE)" alt="Typing Banner" />
-</div>
-
 <p align="center">
   <img src="https://img.shields.io/badge/SECURITY-NIST%20SP%20800--115%20%7C%20PTES%20%7C%20OWASP%20ZAP%20%7C%20Burp%20Suite-090D16?style=for-the-badge&labelColor=1E293B&color=34D399" alt="Security Stack" />
   <img src="https://img.shields.io/badge/RECON%20%26%20OS-Nmap%20%7C%20dnsmap%20%7C%20whatweb%20%7C%20Kali%20%26%20Garuda-090D16?style=for-the-badge&labelColor=1E293B&color=38BDF8" alt="Recon & OS" />
