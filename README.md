@@ -46,11 +46,17 @@
 
 ---
 
-### 📊 GitHub Activity & Donut Breakdown
+### 📊 Tech & Language Focus
 <div align="center">
-  <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyamukkurus&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=34D399" alt="Top Languages Donut Chart" />
-  <img height="185em" src="https://github-readme-stats.vercel.app/api?username=nyamukkurus&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=34D399&icon_color=38BDF8" alt="GitHub Stats" />
+  <img src="https://img.shields.io/badge/PHP%20%26%20Laravel-Web%20Backend-0F172A?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="PHP & Laravel" />
+  <img src="https://img.shields.io/badge/JavaScript%20%26%20HTML5-Frontend%20%26%20Canvas-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15" alt="JavaScript & HTML5" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-UI%20Styling-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/MySQL%20%26%20Supabase-Database-0F172A?style=for-the-badge&logo=mysql&logoColor=34D399" alt="MySQL & Supabase" />
+  <img src="https://img.shields.io/badge/Linux%20%26%20Shell-Pentest%20%26%20Ops-0F172A?style=for-the-badge&logo=linux&logoColor=10B981" alt="Linux & Shell" />
 </div>
+
+<br/>
+
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nyamukkurus&theme=tokyonight&hide_border=true&background=0D1117&ring=34D399&fire=38BDF8&currStreakLabel=34D399" alt="GitHub Streak" />
 </div>
