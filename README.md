@@ -30,11 +30,10 @@ Lulusan **Teknik Informatika UHAMKA** dengan minat dan pengalaman di bidang **Ju
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nyamukkurus&show_icons=true&theme=tokyonight)
 
-## Contribution Snake
-
-![Contribution Snake](https://raw.githubusercontent.com/nyamukkurus/nyamukkurus-/output/github-contribution-grid-snake.svg)
-
-<details>
+### 🍩 Language & Activity Donut Breakdown
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyamukkurus&layout=donut&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=34D399" alt="Top Languages Donut Chart" />
+</div>
 <summary>Dark mode</summary>
 
 ![Contribution Snake (dark)](https://raw.githubusercontent.com/nyamukkurus/nyamukkurus-/output/github-contribution-grid-snake-dark.svg)
