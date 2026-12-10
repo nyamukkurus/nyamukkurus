@@ -70,3 +70,5 @@
   <img src="https://img.shields.io/badge/TOOLSET-OWASP%20ZAP%20%7C%20Burp%20%7C%20Nmap%20%7C%20dnsmap%20%7C%20whatweb-090D16?style=flat-square&labelColor=1E293B&color=38BDF8" alt="Toolset" />
   <img src="https://img.shields.io/badge/HOST-Kali%20%26%20Garuda%20Linux-090D16?style=flat-square&labelColor=1E293B&color=10B981" alt="Linux Environment" />
 </p>
+
+assets/sec-telemetry.svg
