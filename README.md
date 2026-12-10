@@ -38,7 +38,6 @@
 
 ### 🚀 Featured Projects & Research
 * **[`nyamukkurus/mutarjim`](https://github.com/nyamukkurus/mutarjim)** — Web utility & translation project hosted on GitHub.
-* **[`dafaadhari/qhse-super-app`](https://github.com/dafaadhari/qhse-super-app)** — Collaborative web application & database workflow for QHSE operations.
 * **[`nyamukkurus/bataviagarden`](https://github.com/nyamukkurus/bataviagarden)** — Web repository & digital presence project.
 * **SORA App** — Extracurricular robotics management & attendance web platform built with Laravel, Tailwind CSS, and MySQL.
 * **Web Security Assessment (UHAMKA & *IDEALIS* Journal)** — Evaluated web application security vulnerabilities using NIST SP 800-115, OWASP ZAP, DNS reconnaissance (`dnsmap`, `whatweb`), and published research in *IDEALIS: InDonEsiA journaL Information System*.
