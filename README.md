@@ -60,7 +60,7 @@
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nyamukkurus&theme=tokyonight&hide_border=true&background=0D1117&ring=34D399&fire=38BDF8&currStreakLabel=34D399" alt="GitHub Streak" />
 </div>
-🛡️ **Security & Infrastructure Telemetry**
+🛡️ Security & Infrastructure Telemetry
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=34D399&center=true&vCenter=true&width=760&lines=Rayhan+Maulana%2C+S.T.+%7C+Informatics+UHAMKA;Junior+Penetration+Tester+%7C+Full-Stack+Web+Dev;MikroTik+(MTCNA)+%7C+BNSP+%7C+Hikvision+(HCSA-HACE)" alt="Typing Banner" />
 </div>
