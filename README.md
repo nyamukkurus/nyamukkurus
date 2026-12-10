@@ -61,16 +61,8 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nyamukkurus&theme=tokyonight&hide_border=true&background=0D1117&ring=34D399&fire=38BDF8&currStreakLabel=34D399" alt="GitHub Streak" />
 </div>
 ### 🛡️ Security & Infrastructure Telemetry
-<div align="center">
-  <img src="https://raw.githubusercontent.com/nyamukkurus/nyamukkurus/main/assets/sec-telemetry.svg" alt="Security & Infrastructure Telemetry" />
-</div>
-
 <p align="center">
   <img src="https://img.shields.io/badge/METHODOLOGY-NIST%20SP%20800--115%20%7C%20PTES-090D16?style=flat-square&labelColor=1E293B&color=34D399" alt="Methodology" />
   <img src="https://img.shields.io/badge/TOOLSET-OWASP%20ZAP%20%7C%20Burp%20%7C%20Nmap%20%7C%20dnsmap%20%7C%20whatweb-090D16?style=flat-square&labelColor=1E293B&color=38BDF8" alt="Toolset" />
   <img src="https://img.shields.io/badge/HOST-Kali%20%26%20Garuda%20Linux-090D16?style=flat-square&labelColor=1E293B&color=10B981" alt="Linux Environment" />
 </p>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/nyamukkurus/nyamukkurus/main/assets/sec-telemetry.svg" alt="Security & Infrastructure Telemetry" />
-</div>
