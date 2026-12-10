@@ -71,4 +71,6 @@
   <img src="https://img.shields.io/badge/HOST-Kali%20%26%20Garuda%20Linux-090D16?style=flat-square&labelColor=1E293B&color=10B981" alt="Linux Environment" />
 </p>
 
-assets/sec-telemetry.svg
+<div align="center">
+  <img src="https://raw.githubusercontent.com/nyamukkurus/nyamukkurus/main/assets/sec-telemetry.svg" alt="Security & Infrastructure Telemetry" />
+</div>
