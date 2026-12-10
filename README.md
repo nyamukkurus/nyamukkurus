@@ -70,10 +70,3 @@
   <img src="https://img.shields.io/badge/WEB%20%26%20DB-Laravel%20%7C%20PHP%20%7C%20MySQL%20%7C%20Tailwind%20%7C%20Supabase-090D16?style=for-the-badge&labelColor=1E293B&color=10B981" alt="Web & DB" />
   <img src="https://img.shields.io/badge/INFRA%20%26%20IO-MikroTik%20MTCNA%20%7C%20BNSP%20%7C%20Hikvision%20HCSA%20%7C%20Arduino-090D16?style=for-the-badge&labelColor=1E293B&color=0EA5E9" alt="Infra & Hardware" />
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/METHODOLOGY-NIST%20SP%20800--115%20%7C%20PTES-090D16?style=flat-square&labelColor=1E293B&color=34D399" alt="Methodology" />
-  <img src="https://img.shields.io/badge/TOOLSET-OWASP%20ZAP%20%7C%20Burp%20%7C%20Nmap%20%7C%20dnsmap%20%7C%20whatweb-090D16?style=flat-square&labelColor=1E293B&color=38BDF8" alt="Toolset" />
-  <img src="https://img.shields.io/badge/HOST-Kali%20%26%20Garuda%20Linux-090D16?style=flat-square&labelColor=1E293B&color=10B981" alt="Linux Environment" />
-</p>
-
