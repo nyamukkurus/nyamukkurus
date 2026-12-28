@@ -37,11 +37,13 @@
 ---
 
 ### 🚀 Featured Projects & Research
+* **[`nyamukkurus/jadwal-rsud`](https://github.com/nyamukkurus/jadwal-rsud)** — Web-based monthly staff shift-scheduling app (modeled after RSUD Kramat Jati) with automated `P/S/M/X/L/C` shift validation, 168–170h target tracking, Excel export, mobile-first drawer UI, and Vercel/Supabase deployment.
 * **[`nyamukkurus/mutarjim`](https://github.com/nyamukkurus/mutarjim)** — Web utility & translation project hosted on GitHub.
 * **[`nyamukkurus/bataviagarden`](https://github.com/nyamukkurus/bataviagarden)** — Web repository & digital presence project.
 * **SORA App** — Extracurricular robotics management & attendance web platform built with Laravel, Tailwind CSS, and MySQL.
 * **Web Security Assessment (UHAMKA & *IDEALIS* Journal)** — Evaluated web application security vulnerabilities using NIST SP 800-115, OWASP ZAP, DNS reconnaissance (`dnsmap`, `whatweb`), and published research in *IDEALIS: InDonEsiA journaL Information System*.
 * **3-Floor CCTV & Wi-Fi Infrastructure** — Deployed 20 CCTV camera points and expanded Wi-Fi coverage across a three-story building.
+
 
 ---
 
