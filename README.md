@@ -38,6 +38,7 @@
 
 ### 🚀 Featured Projects & Research
 * **[`nyamukkurus/jadwal-rsud`](https://github.com/nyamukkurus/jadwal-rsud)** — Web-based monthly staff shift-scheduling app (modeled after RSUD Kramat Jati) with automated `P/S/M/X/L/C` shift validation, 168–170h target tracking, Excel export, mobile-first drawer UI, and Vercel/Supabase deployment.
+* **Live Demo:** [jadwal-ruangan-rsud.vercel.app](https://jadwal-ruangan-rsud.vercel.app)
 * **[`nyamukkurus/mutarjim`](https://github.com/nyamukkurus/mutarjim)** — Web utility & translation project hosted on GitHub.
 * **[`nyamukkurus/bataviagarden`](https://github.com/nyamukkurus/bataviagarden)** — Web repository & digital presence project.
 * **SORA App** — Extracurricular robotics management & attendance web platform built with Laravel, Tailwind CSS, and MySQL.
